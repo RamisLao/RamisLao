@@ -2,7 +2,7 @@
 
 Game programmer and technical designer in Mexico City. I build **game systems, tools for the team, and gameplay**, mostly in Unity and C#.
 
-- 🎮 With my studio, [Crafted Mayhem](https://www.craftedmayhem.studio/), I took [Party Demon](https://store.steampowered.com/app/1659530/Party_Demon/) from start to launch on Steam, and I’m now building **Shutterbug Skies**, a cozy idle game.
+- 🎮 With my studio, [Crafted Mayhem](https://www.craftedmayhem.studio/), I took [Party Demon](https://store.steampowered.com/app/1659530/Party_Demon/) from start to launch on Steam, and I’m now building [Shutterbug Skies](https://store.steampowered.com/app/5523830/Shutterbug_Skies_Idle_Camping/), a cozy idle game.
 - 🛠️ I specialize in systems: economies, save systems, game states and the tools designers use.
 - 💼 Looking for a **full-time remote role** at a small or mid-size studio, in English or Spanish.
 
